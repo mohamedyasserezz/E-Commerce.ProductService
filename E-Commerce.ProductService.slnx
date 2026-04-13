@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProductMicroService.Api/ProductMicroService.Api.csproj" />
+  <Project Path="ProductMicroService.BLL/ProductMicroService.BLL.csproj" />
+  <Project Path="ProductMicroService.DAL/ProductMicroService.DAL.csproj" />
+</Solution>
