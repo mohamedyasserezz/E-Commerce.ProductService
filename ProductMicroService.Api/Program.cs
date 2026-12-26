@@ -11,6 +11,7 @@ builder.Services.AddBLL(builder.Configuration);
 builder.Services.AddDAL(builder.Configuration);
 
 builder.Services.AddControllers();
+
 builder.Services.ConfigureHttpJsonOptions(options =>
 {
     options.SerializerOptions.Converters.Add(new JsonStringEnumConverter());

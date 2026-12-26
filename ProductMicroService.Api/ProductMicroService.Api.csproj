@@ -21,4 +21,9 @@
     <ProjectReference Include="..\ProductMicroService.BLL\ProductMicroService.BLL.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="mysql-init\" />
+    <Folder Include="postgres-init\" />
+  </ItemGroup>
+
 </Project>
